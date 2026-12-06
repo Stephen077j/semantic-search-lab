@@ -3,6 +3,8 @@
 # 🔎 Semantic Search Lab
 
 **Search by meaning, not keywords — a mini-RAG retriever that runs 100% in your browser.**
+
+**Live demo: https://stephen077j.github.io/semantic-search-lab/**
 No server, no API key, no cost.
 
 ![transformers.js](https://img.shields.io/badge/transformers.js-in--browser-FFD21E)
